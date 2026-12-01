@@ -1,0 +1,336 @@
+{
+  "priceNote": "Preț orientativ, confirmat la diagnostic.",
+  "services": [
+    {
+      "id": "display",
+      "name": "Display",
+      "description": "Înlocuire ecran complet, cu montaj.",
+      "enabled": true
+    },
+    {
+      "id": "baterie",
+      "name": "Baterie",
+      "description": "Baterie nouă, verificată după montaj.",
+      "enabled": true
+    },
+    {
+      "id": "port-incarcare",
+      "name": "Port încărcare",
+      "description": "Schimbarea portului de încărcare.",
+      "enabled": true
+    },
+    {
+      "id": "camera-spate",
+      "name": "Cameră spate",
+      "description": "Modulul camerei din spate.",
+      "enabled": true
+    },
+    {
+      "id": "sticla-spate",
+      "name": "Sticlă spate",
+      "description": "Sticla din spate, fără display.",
+      "enabled": true
+    },
+    {
+      "id": "diagnostic",
+      "name": "Diagnostic",
+      "description": "Verificare în service. Se scade din reparație dacă o faci la noi.",
+      "enabled": true
+    }
+  ],
+  "accessories": [
+    {
+      "id": "folie",
+      "name": "Folie de protecție",
+      "description": "Folie de sticlă, montată în service.",
+      "enabled": true,
+      "price": 40
+    },
+    {
+      "id": "husa",
+      "name": "Husă",
+      "description": "Husă pentru modelul adus.",
+      "enabled": true,
+      "price": 70
+    },
+    {
+      "id": "cablu",
+      "name": "Cablu",
+      "description": "Cablu de încărcare.",
+      "enabled": true,
+      "price": 35
+    },
+    {
+      "id": "incarcator",
+      "name": "Încărcător",
+      "description": "Încărcător de priză.",
+      "enabled": true,
+      "price": 65
+    }
+  ],
+  "tiers": {
+    "apple-standard": {
+      "display": {
+        "price": 549,
+        "stock": "in_shop"
+      },
+      "baterie": {
+        "price": 199,
+        "stock": "in_shop"
+      },
+      "port-incarcare": {
+        "price": 179,
+        "stock": "order"
+      },
+      "camera-spate": {
+        "price": 329,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 249,
+        "stock": "in_shop"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    },
+    "apple-pro": {
+      "display": {
+        "price": 1099,
+        "stock": "order"
+      },
+      "baterie": {
+        "price": 279,
+        "stock": "in_shop"
+      },
+      "port-incarcare": {
+        "price": 229,
+        "stock": "order"
+      },
+      "camera-spate": {
+        "price": 549,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 349,
+        "stock": "in_shop"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    },
+    "apple-pro-max": {
+      "display": {
+        "price": 1499,
+        "stock": "order"
+      },
+      "baterie": {
+        "price": 329,
+        "stock": "in_shop"
+      },
+      "port-incarcare": {
+        "price": 249,
+        "stock": "order"
+      },
+      "camera-spate": {
+        "price": 699,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 399,
+        "stock": "order"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    },
+    "samsung-a": {
+      "display": {
+        "price": 349,
+        "stock": "in_shop"
+      },
+      "baterie": {
+        "price": 149,
+        "stock": "in_shop"
+      },
+      "port-incarcare": {
+        "price": 129,
+        "stock": "in_shop"
+      },
+      "camera-spate": {
+        "price": 199,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 149,
+        "stock": "unavailable"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    },
+    "samsung-s": {
+      "display": {
+        "price": 799,
+        "stock": "in_shop"
+      },
+      "baterie": {
+        "price": 229,
+        "stock": "in_shop"
+      },
+      "port-incarcare": {
+        "price": 179,
+        "stock": "order"
+      },
+      "camera-spate": {
+        "price": 399,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 299,
+        "stock": "in_shop"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    },
+    "samsung-fold": {
+      "display": {
+        "price": 1899,
+        "stock": "order"
+      },
+      "baterie": {
+        "price": 349,
+        "stock": "order"
+      },
+      "port-incarcare": {
+        "price": 299,
+        "stock": "order"
+      },
+      "camera-spate": {
+        "price": 599,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 449,
+        "stock": "unavailable"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    },
+    "xiaomi-mid": {
+      "display": {
+        "price": 299,
+        "stock": "in_shop"
+      },
+      "baterie": {
+        "price": 129,
+        "stock": "in_shop"
+      },
+      "port-incarcare": {
+        "price": 99,
+        "stock": "in_shop"
+      },
+      "camera-spate": {
+        "price": 179,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 129,
+        "stock": "order"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    },
+    "xiaomi-flagship": {
+      "display": {
+        "price": 649,
+        "stock": "order"
+      },
+      "baterie": {
+        "price": 199,
+        "stock": "in_shop"
+      },
+      "port-incarcare": {
+        "price": 149,
+        "stock": "order"
+      },
+      "camera-spate": {
+        "price": 329,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 199,
+        "stock": "in_shop"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    },
+    "generic": {
+      "display": {
+        "price": 399,
+        "stock": "in_shop"
+      },
+      "baterie": {
+        "price": 159,
+        "stock": "in_shop"
+      },
+      "port-incarcare": {
+        "price": 139,
+        "stock": "order"
+      },
+      "camera-spate": {
+        "price": 229,
+        "stock": "order"
+      },
+      "sticla-spate": {
+        "price": 169,
+        "stock": "order"
+      },
+      "diagnostic": {
+        "price": 50,
+        "stock": "in_shop"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "modelSlug": "iphone-13",
+      "serviceId": "display",
+      "price": 499,
+      "stock": "in_shop"
+    },
+    {
+      "modelSlug": "iphone-13",
+      "serviceId": "camera-spate",
+      "stock": "in_shop"
+    },
+    {
+      "modelSlug": "iphone-13",
+      "serviceId": "sticla-spate",
+      "enabled": false
+    },
+    {
+      "modelSlug": "galaxy-s24",
+      "serviceId": "display",
+      "price": 899,
+      "stock": "order"
+    },
+    {
+      "modelSlug": "pixel-8",
+      "serviceId": "camera-spate",
+      "stock": "unavailable"
+    }
+  ]
+}

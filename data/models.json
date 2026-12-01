@@ -1,0 +1,2450 @@
+[
+  {
+    "slug": "iphone-16e",
+    "brand": "Apple",
+    "name": "iPhone 16e",
+    "year": 2025,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-16e-8gb-128gb-5g"
+  },
+  {
+    "slug": "iphone-17",
+    "brand": "Apple",
+    "name": "iPhone 17",
+    "year": 2025,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-17-8gb-256gb-5g"
+  },
+  {
+    "slug": "iphone-17-pro",
+    "brand": "Apple",
+    "name": "iPhone 17 Pro",
+    "year": 2025,
+    "tier": "apple-pro",
+    "techApiSlug": "apple-iphone-17-pro-12gb-256gb-5g"
+  },
+  {
+    "slug": "iphone-17-pro-max",
+    "brand": "Apple",
+    "name": "iPhone 17 Pro Max",
+    "year": 2025,
+    "tier": "apple-pro-max",
+    "techApiSlug": "apple-iphone-17-pro-max-12gb-256gb-5g"
+  },
+  {
+    "slug": "iphone-17e",
+    "brand": "Apple",
+    "name": "iPhone 17e",
+    "year": 2025,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-17e-512gb-8gb-512gb-5g"
+  },
+  {
+    "slug": "iphone-air",
+    "brand": "Apple",
+    "name": "iPhone Air",
+    "year": 2025,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-air-8gb-256gb-5g"
+  },
+  {
+    "slug": "iphone-16",
+    "brand": "Apple",
+    "name": "iPhone 16",
+    "year": 2024,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-16-6gb-128gb"
+  },
+  {
+    "slug": "iphone-16-plus",
+    "brand": "Apple",
+    "name": "iPhone 16 Plus",
+    "year": 2024,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-16-plus-6gb-128gb"
+  },
+  {
+    "slug": "iphone-16-pro",
+    "brand": "Apple",
+    "name": "iPhone 16 Pro",
+    "year": 2024,
+    "tier": "apple-pro",
+    "techApiSlug": "apple-iphone-16-pro-6gb-128gb"
+  },
+  {
+    "slug": "iphone-16-pro-max",
+    "brand": "Apple",
+    "name": "iPhone 16 Pro Max",
+    "year": 2024,
+    "tier": "apple-pro-max",
+    "techApiSlug": "apple-iphone-16-pro-max-6gb-128gb"
+  },
+  {
+    "slug": "iphone-15",
+    "brand": "Apple",
+    "name": "iPhone 15",
+    "year": 2023,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-15-6gb-128gb"
+  },
+  {
+    "slug": "iphone-15-plus",
+    "brand": "Apple",
+    "name": "iPhone 15 Plus",
+    "year": 2023,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-15-plus-6gb-128gb"
+  },
+  {
+    "slug": "iphone-15-pro",
+    "brand": "Apple",
+    "name": "iPhone 15 Pro",
+    "year": 2023,
+    "tier": "apple-pro",
+    "techApiSlug": "apple-iphone-15-pro-6gb-128gb"
+  },
+  {
+    "slug": "iphone-15-pro-max",
+    "brand": "Apple",
+    "name": "iPhone 15 Pro Max",
+    "year": 2023,
+    "tier": "apple-pro-max",
+    "techApiSlug": "apple-iphone-15-pro-max-6gb-128gb"
+  },
+  {
+    "slug": "iphone-14",
+    "brand": "Apple",
+    "name": "iPhone 14",
+    "year": 2022,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-14-6gb-128gb"
+  },
+  {
+    "slug": "iphone-14-plus",
+    "brand": "Apple",
+    "name": "iPhone 14 Plus",
+    "year": 2022,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-14-plus-6gb-128gb"
+  },
+  {
+    "slug": "iphone-14-pro",
+    "brand": "Apple",
+    "name": "iPhone 14 Pro",
+    "year": 2022,
+    "tier": "apple-pro",
+    "techApiSlug": "apple-iphone-14-pro-6gb-128gb"
+  },
+  {
+    "slug": "iphone-14-pro-max",
+    "brand": "Apple",
+    "name": "iPhone 14 Pro Max",
+    "year": 2022,
+    "tier": "apple-pro-max",
+    "techApiSlug": "apple-iphone-14-pro-max-6gb-128gb"
+  },
+  {
+    "slug": "iphone-se-2022",
+    "brand": "Apple",
+    "name": "iPhone SE (2022)",
+    "year": 2022,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-se-3rd"
+  },
+  {
+    "slug": "iphone-13",
+    "brand": "Apple",
+    "name": "iPhone 13",
+    "year": 2021,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-13-4gb-128gb"
+  },
+  {
+    "slug": "iphone-13-mini",
+    "brand": "Apple",
+    "name": "iPhone 13 mini",
+    "year": 2021,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-13-mini-4gb-128gb"
+  },
+  {
+    "slug": "iphone-13-pro",
+    "brand": "Apple",
+    "name": "iPhone 13 Pro",
+    "year": 2021,
+    "tier": "apple-pro",
+    "techApiSlug": "apple-iphone-13-pro-6gb-128gb"
+  },
+  {
+    "slug": "iphone-13-pro-max",
+    "brand": "Apple",
+    "name": "iPhone 13 Pro Max",
+    "year": 2021,
+    "tier": "apple-pro-max",
+    "techApiSlug": "apple-iphone-13-pro-max-6gb-128gb"
+  },
+  {
+    "slug": "iphone-12",
+    "brand": "Apple",
+    "name": "iPhone 12",
+    "year": 2020,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-12-4gb-64gb"
+  },
+  {
+    "slug": "iphone-12-mini",
+    "brand": "Apple",
+    "name": "iPhone 12 mini",
+    "year": 2020,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-12-mini-4gb-64gb"
+  },
+  {
+    "slug": "iphone-12-pro",
+    "brand": "Apple",
+    "name": "iPhone 12 Pro",
+    "year": 2020,
+    "tier": "apple-pro",
+    "techApiSlug": "apple-iphone-12-pro-6gb-128gb"
+  },
+  {
+    "slug": "iphone-12-pro-max",
+    "brand": "Apple",
+    "name": "iPhone 12 Pro Max",
+    "year": 2020,
+    "tier": "apple-pro-max",
+    "techApiSlug": "apple-iphone-12-pro-max-6gb-128gb"
+  },
+  {
+    "slug": "iphone-se-2020",
+    "brand": "Apple",
+    "name": "iPhone SE (2020)",
+    "year": 2020,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-se-2nd"
+  },
+  {
+    "slug": "iphone-11",
+    "brand": "Apple",
+    "name": "iPhone 11",
+    "year": 2019,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-11-4gb-64gb"
+  },
+  {
+    "slug": "iphone-11-pro",
+    "brand": "Apple",
+    "name": "iPhone 11 Pro",
+    "year": 2019,
+    "tier": "apple-pro",
+    "techApiSlug": "apple-iphone-11-pro-4gb-64gb"
+  },
+  {
+    "slug": "iphone-11-pro-max",
+    "brand": "Apple",
+    "name": "iPhone 11 Pro Max",
+    "year": 2019,
+    "tier": "apple-pro-max",
+    "techApiSlug": "apple-iphone-11-pro-max-4gb-64gb"
+  },
+  {
+    "slug": "iphone-xr",
+    "brand": "Apple",
+    "name": "iPhone XR",
+    "year": 2018,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-xr-3gb-64gb"
+  },
+  {
+    "slug": "iphone-xs",
+    "brand": "Apple",
+    "name": "iPhone XS",
+    "year": 2018,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-xs-4gb-64gb"
+  },
+  {
+    "slug": "iphone-xs-max",
+    "brand": "Apple",
+    "name": "iPhone XS Max",
+    "year": 2018,
+    "tier": "apple-standard",
+    "techApiSlug": "apple-iphone-xs-max-4gb-64gb"
+  },
+  {
+    "slug": "galaxy-a37",
+    "brand": "Samsung",
+    "name": "Galaxy A37",
+    "year": 2026,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a37-5g-8gb-ram-256-gb-8gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-a57",
+    "brand": "Samsung",
+    "name": "Galaxy A57",
+    "year": 2026,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a57-12gb-ram-256gb-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-s26",
+    "brand": "Samsung",
+    "name": "Galaxy S26",
+    "year": 2026,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s26-12gb-ram-512gb-12gb-512gb-5g"
+  },
+  {
+    "slug": "galaxy-s26-fe",
+    "brand": "Samsung",
+    "name": "Galaxy S26 FE",
+    "year": 2026,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s26-fe"
+  },
+  {
+    "slug": "galaxy-s26-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S26 Plus",
+    "year": 2026,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s26-plus-12gb-ram-512gb-12gb-512gb-5g"
+  },
+  {
+    "slug": "galaxy-s26-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy S26 Ultra",
+    "year": 2026,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-sm-s948w-galaxy-s26-ultra-5g-td-lte-ca-1tb-samsung-miracle-3"
+  },
+  {
+    "slug": "galaxy-z-flip-8",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip 8",
+    "year": 2026,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-flip-8"
+  },
+  {
+    "slug": "galaxy-z-fold-8",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold 8",
+    "year": 2026,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold-8-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-z-fold-8-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold 8 Ultra",
+    "year": 2026,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold-8-ultra-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-a56",
+    "brand": "Samsung",
+    "name": "Galaxy A56",
+    "year": 2025,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a56-8gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-a75",
+    "brand": "Samsung",
+    "name": "Galaxy A75",
+    "year": 2025,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a75-5g-8gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-s25",
+    "brand": "Samsung",
+    "name": "Galaxy S25",
+    "year": 2025,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s25-12gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-s25-fe",
+    "brand": "Samsung",
+    "name": "Galaxy S25 FE",
+    "year": 2025,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s25-fe-8gb-ram-256gb-8gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-s25-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S25 Plus",
+    "year": 2025,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s25-plus-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-s25-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy S25 Ultra",
+    "year": 2025,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s25-ultra-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-z-flip-7",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip 7",
+    "year": 2025,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-flip-7-5g-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-z-fold-7",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold 7",
+    "year": 2025,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold7-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-a06",
+    "brand": "Samsung",
+    "name": "Galaxy A06",
+    "year": 2024,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a06-4gb-64gb-4g"
+  },
+  {
+    "slug": "galaxy-a35",
+    "brand": "Samsung",
+    "name": "Galaxy A35",
+    "year": 2024,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a35-8gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-a55",
+    "brand": "Samsung",
+    "name": "Galaxy A55",
+    "year": 2024,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a55-8gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-s24",
+    "brand": "Samsung",
+    "name": "Galaxy S24",
+    "year": 2024,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s24-8gb-128gb"
+  },
+  {
+    "slug": "galaxy-s24-fe",
+    "brand": "Samsung",
+    "name": "Galaxy S24 FE",
+    "year": 2024,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s24-fe-8gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-s24-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S24 Plus",
+    "year": 2024,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s24-plus-8gb-256gb"
+  },
+  {
+    "slug": "galaxy-s24-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy S24 Ultra",
+    "year": 2024,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s24-ultra-12gb-128gb"
+  },
+  {
+    "slug": "galaxy-z-flip-6",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip 6",
+    "year": 2024,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-flip6-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-z-fold-6",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold 6",
+    "year": 2024,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold6-12gb-256gb"
+  },
+  {
+    "slug": "galaxy-a34",
+    "brand": "Samsung",
+    "name": "Galaxy A34",
+    "year": 2023,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a34-6gb-128gb"
+  },
+  {
+    "slug": "galaxy-a52",
+    "brand": "Samsung",
+    "name": "Galaxy A52",
+    "year": 2023,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a52-8gb-128gb-4g"
+  },
+  {
+    "slug": "galaxy-a54",
+    "brand": "Samsung",
+    "name": "Galaxy A54",
+    "year": 2023,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a54-6gb-128gb"
+  },
+  {
+    "slug": "galaxy-s23",
+    "brand": "Samsung",
+    "name": "Galaxy S23",
+    "year": 2023,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s23-8gb-128gb"
+  },
+  {
+    "slug": "galaxy-s23-fe",
+    "brand": "Samsung",
+    "name": "Galaxy S23 FE",
+    "year": 2023,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s23-fe-8gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-s23-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S23 Plus",
+    "year": 2023,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s23-plus-8gb-128gb"
+  },
+  {
+    "slug": "galaxy-s23-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy S23 Ultra",
+    "year": 2023,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s23-ultra-12gb-128gb"
+  },
+  {
+    "slug": "galaxy-z-flip-5",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip 5",
+    "year": 2023,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-flip-5-8gb-256gb"
+  },
+  {
+    "slug": "galaxy-z-fold-5",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold 5",
+    "year": 2023,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold-5-12gb-256gb"
+  },
+  {
+    "slug": "galaxy-a33",
+    "brand": "Samsung",
+    "name": "Galaxy A33",
+    "year": 2022,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a33-5g-6gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-a53",
+    "brand": "Samsung",
+    "name": "Galaxy A53",
+    "year": 2022,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a53-5g-6gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-a73",
+    "brand": "Samsung",
+    "name": "Galaxy A73",
+    "year": 2022,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a73-5g-8gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-s22",
+    "brand": "Samsung",
+    "name": "Galaxy S22",
+    "year": 2022,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s22-8gb-128gb"
+  },
+  {
+    "slug": "galaxy-s22-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S22 Plus",
+    "year": 2022,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s22-plus-8gb-128gb"
+  },
+  {
+    "slug": "galaxy-s22-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy S22 Ultra",
+    "year": 2022,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s22-ultra-12gb-128gb"
+  },
+  {
+    "slug": "galaxy-z-flip-4",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip 4",
+    "year": 2022,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-flip-4-8gb-256gb"
+  },
+  {
+    "slug": "galaxy-z-fold-4",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold 4",
+    "year": 2022,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold-4-12gb-256gb"
+  },
+  {
+    "slug": "galaxy-a52s",
+    "brand": "Samsung",
+    "name": "Galaxy A52s",
+    "year": 2021,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a52s-5g-6gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-a72",
+    "brand": "Samsung",
+    "name": "Galaxy A72",
+    "year": 2021,
+    "tier": "samsung-a",
+    "techApiSlug": "samsung-galaxy-a72-8gb-256gb-4g"
+  },
+  {
+    "slug": "galaxy-s21",
+    "brand": "Samsung",
+    "name": "Galaxy S21",
+    "year": 2021,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s21-8gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-s21-fe",
+    "brand": "Samsung",
+    "name": "Galaxy S21 FE",
+    "year": 2021,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s21-fe-5g-6gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-s21-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S21 Plus",
+    "year": 2021,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s21-plus-8gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-s21-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy S21 Ultra",
+    "year": 2021,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s21-ultra-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-z-flip-3",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip 3",
+    "year": 2021,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-flip-3-8gb-128gb-5g"
+  },
+  {
+    "slug": "galaxy-z-fold-3",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold 3",
+    "year": 2021,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold-3-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-note-20",
+    "brand": "Samsung",
+    "name": "Galaxy Note 20",
+    "year": 2020,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-note-20-8gb-128gb"
+  },
+  {
+    "slug": "galaxy-note-20-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy Note 20 Ultra",
+    "year": 2020,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-note-20-ultra-12gb-128gb"
+  },
+  {
+    "slug": "galaxy-s20",
+    "brand": "Samsung",
+    "name": "Galaxy S20",
+    "year": 2020,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s20-8gb-128gb-4g"
+  },
+  {
+    "slug": "galaxy-s20-fe",
+    "brand": "Samsung",
+    "name": "Galaxy S20 FE",
+    "year": 2020,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s20-fe-4g"
+  },
+  {
+    "slug": "galaxy-s20-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S20 Plus",
+    "year": 2020,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s20-plus-8gb-128gb-4g"
+  },
+  {
+    "slug": "galaxy-s20-ultra",
+    "brand": "Samsung",
+    "name": "Galaxy S20 Ultra",
+    "year": 2020,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s20-ultra-12gb-128gb-4g"
+  },
+  {
+    "slug": "galaxy-z-flip",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip",
+    "year": 2020,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-flip-8gb-8gb-5g"
+  },
+  {
+    "slug": "galaxy-z-fold-2",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold 2",
+    "year": 2020,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold2-5g-12gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-note-10",
+    "brand": "Samsung",
+    "name": "Galaxy Note 10",
+    "year": 2019,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-note-10-8gb-128gb"
+  },
+  {
+    "slug": "galaxy-note-10-lite",
+    "brand": "Samsung",
+    "name": "Galaxy Note 10 Lite",
+    "year": 2019,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-note-10-lite-6gb"
+  },
+  {
+    "slug": "galaxy-note-10-plus",
+    "brand": "Samsung",
+    "name": "Galaxy Note 10 Plus",
+    "year": 2019,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-note-10-plus-12gb-256gb"
+  },
+  {
+    "slug": "galaxy-s10",
+    "brand": "Samsung",
+    "name": "Galaxy S10",
+    "year": 2019,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s10-5g-8gb-256gb-5g"
+  },
+  {
+    "slug": "galaxy-s10-lite",
+    "brand": "Samsung",
+    "name": "Galaxy S10 Lite",
+    "year": 2019,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s10-lite-8gb-128gb-4g"
+  },
+  {
+    "slug": "galaxy-s10-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S10 Plus",
+    "year": 2019,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s10-plus-8gb-128gb-4g"
+  },
+  {
+    "slug": "galaxy-s10e",
+    "brand": "Samsung",
+    "name": "Galaxy S10e",
+    "year": 2019,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s10e-8gb-128gb-4g"
+  },
+  {
+    "slug": "galaxy-z-fold",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold",
+    "year": 2019,
+    "tier": "samsung-fold",
+    "techApiSlug": "samsung-galaxy-z-fold"
+  },
+  {
+    "slug": "galaxy-note-9",
+    "brand": "Samsung",
+    "name": "Galaxy Note 9",
+    "year": 2018,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-note9-6gb-128gb-4g"
+  },
+  {
+    "slug": "galaxy-s9",
+    "brand": "Samsung",
+    "name": "Galaxy S9",
+    "year": 2018,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s9-6gb-64gb-4g"
+  },
+  {
+    "slug": "galaxy-s9-plus",
+    "brand": "Samsung",
+    "name": "Galaxy S9 Plus",
+    "year": 2018,
+    "tier": "samsung-s",
+    "techApiSlug": "samsung-galaxy-s9-plus-6gb-128gb-4g"
+  },
+  {
+    "slug": "redmi-a7-4g",
+    "brand": "Xiaomi",
+    "name": "Redmi A7 4G",
+    "year": 2026,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-a7-4g-3gb-64gb-4g-lte"
+  },
+  {
+    "slug": "redmi-note-15",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 15",
+    "year": 2026,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-15"
+  },
+  {
+    "slug": "mi-17",
+    "brand": "Xiaomi",
+    "name": "Mi 17",
+    "year": 2025,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "xiaomi-mi-17-5g-premium-edition-dual-sim-td-lte-cn-1tb-25113pn0ec-xiaomi-pudding"
+  },
+  {
+    "slug": "redmi-note-13s",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 13S",
+    "year": 2025,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-note-13s-6gb-64gb-4g-lte"
+  },
+  {
+    "slug": "redmi-note-14",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 14",
+    "year": 2025,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-14-q133885145"
+  },
+  {
+    "slug": "redmi-note-14-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 14 Pro",
+    "year": 2025,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-note-14-pro-8gb-256gb-4g"
+  },
+  {
+    "slug": "redmi-note-14s",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 14S",
+    "year": 2025,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-note-14s-8gb-256gb-5g"
+  },
+  {
+    "slug": "redmi-note-13",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 13",
+    "year": 2024,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-note-13-12gb-6gb-5g"
+  },
+  {
+    "slug": "redmi-note-13-4g",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 13 4G",
+    "year": 2024,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-note-13-4g-6gb-128gb-4g"
+  },
+  {
+    "slug": "redmi-note-13-5g",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 13 5G",
+    "year": 2024,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-note-13-5g-6gb-128gb-5g"
+  },
+  {
+    "slug": "redmi-note-14-4g",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 14 4G",
+    "year": 2024,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-14-4g"
+  },
+  {
+    "slug": "redmi-note-14-5g",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 14 5G",
+    "year": 2024,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-note-14-6gb-128gb"
+  },
+  {
+    "slug": "redmi-note-12-5g",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 12 5G",
+    "year": 2023,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-redmi-note-12-5g-4gb-128gb-5g"
+  },
+  {
+    "slug": "redmi-note-12s",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 12S",
+    "year": 2023,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-12s"
+  },
+  {
+    "slug": "redmi-note-13-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 13 Pro",
+    "year": 2023,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-13-pro"
+  },
+  {
+    "slug": "redmi-note-13-pro-plus",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 13 Pro+",
+    "year": 2023,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "redmi-note-13-pro-plus"
+  },
+  {
+    "slug": "redmi-note-11s",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 11S",
+    "year": 2022,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-11s"
+  },
+  {
+    "slug": "redmi-note-12",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 12",
+    "year": 2022,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-12"
+  },
+  {
+    "slug": "redmi-note-12-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 12 Pro",
+    "year": 2022,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-12-pro"
+  },
+  {
+    "slug": "redmi-note-12-pro-plus",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 12 Pro+",
+    "year": 2022,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "redmi-note-12-pro-plus"
+  },
+  {
+    "slug": "redmi-note-10",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 10",
+    "year": 2021,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-10"
+  },
+  {
+    "slug": "redmi-note-10s",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 10S",
+    "year": 2021,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-10s-2021"
+  },
+  {
+    "slug": "redmi-note-11",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 11",
+    "year": 2021,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-11"
+  },
+  {
+    "slug": "redmi-note-11-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 11 Pro",
+    "year": 2021,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-11-pro"
+  },
+  {
+    "slug": "redmi-note-9",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 9",
+    "year": 2020,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-9"
+  },
+  {
+    "slug": "redmi-note-9-5g",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 9 5G",
+    "year": 2020,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-9-5g"
+  },
+  {
+    "slug": "redmi-note-9-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 9 Pro",
+    "year": 2020,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-9-pro"
+  },
+  {
+    "slug": "redmi-note-9s",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 9S",
+    "year": 2020,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-9s"
+  },
+  {
+    "slug": "redmi-note-7",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 7",
+    "year": 2019,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-7"
+  },
+  {
+    "slug": "redmi-note-7s",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 7S",
+    "year": 2019,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-7s"
+  },
+  {
+    "slug": "redmi-note-8",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 8",
+    "year": 2019,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-8"
+  },
+  {
+    "slug": "redmi-note-8-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 8 Pro",
+    "year": 2019,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-8-pro"
+  },
+  {
+    "slug": "redmi-6",
+    "brand": "Xiaomi",
+    "name": "Redmi 6",
+    "year": 2018,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-6"
+  },
+  {
+    "slug": "redmi-note-5",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 5",
+    "year": 2018,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-5-redmi-5-plus"
+  },
+  {
+    "slug": "redmi-note-5-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 5 Pro",
+    "year": 2018,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-5-pro"
+  },
+  {
+    "slug": "redmi-note-6-pro",
+    "brand": "Xiaomi",
+    "name": "Redmi Note 6 Pro",
+    "year": 2018,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "redmi-note-6-pro"
+  },
+  {
+    "slug": "poco-c81",
+    "brand": "Poco",
+    "name": "Poco C81",
+    "year": 2026,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-poco-c81-4gb-64gb-4g-lte"
+  },
+  {
+    "slug": "poco-f9-pro",
+    "brand": "Poco",
+    "name": "Poco F9 Pro",
+    "year": 2026,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "poco-f9-pro"
+  },
+  {
+    "slug": "poco-m8",
+    "brand": "Poco",
+    "name": "Poco M8",
+    "year": 2026,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "xiaomi-poco-m8-8gb-8gb-5g"
+  },
+  {
+    "slug": "poco-f7",
+    "brand": "Poco",
+    "name": "Poco F7",
+    "year": 2025,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "xiaomi-poco-f7-5g-12gb-256gb-5g"
+  },
+  {
+    "slug": "poco-x7",
+    "brand": "Poco",
+    "name": "Poco X7",
+    "year": 2025,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x7-6gb-128gb"
+  },
+  {
+    "slug": "poco-x7-pro",
+    "brand": "Poco",
+    "name": "Poco X7 Pro",
+    "year": 2025,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x7-pro"
+  },
+  {
+    "slug": "poco-f6",
+    "brand": "Poco",
+    "name": "Poco F6",
+    "year": 2024,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "poco-f6"
+  },
+  {
+    "slug": "poco-x6",
+    "brand": "Poco",
+    "name": "Poco X6",
+    "year": 2024,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x6"
+  },
+  {
+    "slug": "poco-x6-pro",
+    "brand": "Poco",
+    "name": "Poco X6 Pro",
+    "year": 2024,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x6-pro"
+  },
+  {
+    "slug": "poco-f5",
+    "brand": "Poco",
+    "name": "Poco F5",
+    "year": 2023,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "poco-f5"
+  },
+  {
+    "slug": "poco-x5",
+    "brand": "Poco",
+    "name": "Poco X5",
+    "year": 2023,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x5"
+  },
+  {
+    "slug": "poco-x5-pro",
+    "brand": "Poco",
+    "name": "Poco X5 Pro",
+    "year": 2023,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x5-pro"
+  },
+  {
+    "slug": "poco-f4",
+    "brand": "Poco",
+    "name": "Poco F4",
+    "year": 2022,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "poco-f4"
+  },
+  {
+    "slug": "poco-x4-gt",
+    "brand": "Poco",
+    "name": "Poco X4 GT",
+    "year": 2022,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x4-gt"
+  },
+  {
+    "slug": "poco-x4-pro",
+    "brand": "Poco",
+    "name": "Poco X4 Pro",
+    "year": 2022,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x4-pro"
+  },
+  {
+    "slug": "poco-f3",
+    "brand": "Poco",
+    "name": "Poco F3",
+    "year": 2021,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "poco-f3"
+  },
+  {
+    "slug": "poco-x3",
+    "brand": "Poco",
+    "name": "Poco X3",
+    "year": 2021,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x3-nfc"
+  },
+  {
+    "slug": "poco-x3-pro",
+    "brand": "Poco",
+    "name": "Poco X3 Pro",
+    "year": 2021,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x3-pro-6gb-128gb"
+  },
+  {
+    "slug": "poco-f2-pro",
+    "brand": "Poco",
+    "name": "Poco F2 Pro",
+    "year": 2020,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "poco-f2-pro"
+  },
+  {
+    "slug": "poco-m3",
+    "brand": "Poco",
+    "name": "Poco M3",
+    "year": 2020,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-m3"
+  },
+  {
+    "slug": "poco-x2",
+    "brand": "Poco",
+    "name": "Poco X2",
+    "year": 2020,
+    "tier": "xiaomi-mid",
+    "techApiSlug": "poco-x2"
+  },
+  {
+    "slug": "poco-f1",
+    "brand": "Poco",
+    "name": "Poco F1",
+    "year": 2018,
+    "tier": "xiaomi-flagship",
+    "techApiSlug": "xiaomi-poco-f1-6gb-64gb-4g-lte"
+  },
+  {
+    "slug": "huawei-nova-13i",
+    "brand": "Huawei",
+    "name": "Huawei Nova 13i",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "huawei-nova-13i-8gb-128gb-4g-lte"
+  },
+  {
+    "slug": "huawei-nova-14i",
+    "brand": "Huawei",
+    "name": "Huawei Nova 14i",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "huawei-nova-14i"
+  },
+  {
+    "slug": "huawei-pura-80",
+    "brand": "Huawei",
+    "name": "Huawei Pura 80",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "huawei-pura-80-12gb"
+  },
+  {
+    "slug": "huawei-nova-12i",
+    "brand": "Huawei",
+    "name": "Huawei Nova 12i",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "huawei-nova-12i-8gb-256gb-4g-lte"
+  },
+  {
+    "slug": "huawei-nova-13",
+    "brand": "Huawei",
+    "name": "Huawei Nova 13",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "huawei-nova-13-8gb-256gb"
+  },
+  {
+    "slug": "huawei-pura-70",
+    "brand": "Huawei",
+    "name": "Huawei Pura 70",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "huawei-pura-70-12gb-256gb-5g"
+  },
+  {
+    "slug": "huawei-p60",
+    "brand": "Huawei",
+    "name": "Huawei P60",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "huawei-p60-8gb"
+  },
+  {
+    "slug": "huawei-p60-pro",
+    "brand": "Huawei",
+    "name": "Huawei P60 Pro",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "huawei-p60-pro"
+  },
+  {
+    "slug": "huawei-nova-10",
+    "brand": "Huawei",
+    "name": "Huawei Nova 10",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "huawei-nova-10-8gb-128gb-4g-lte"
+  },
+  {
+    "slug": "huawei-nova-10z",
+    "brand": "Huawei",
+    "name": "Huawei Nova 10z",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "huawei-nova-10z"
+  },
+  {
+    "slug": "huawei-p50",
+    "brand": "Huawei",
+    "name": "Huawei P50",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "huawei-p50-8gb-8gb-4g-lte"
+  },
+  {
+    "slug": "huawei-p50-pro",
+    "brand": "Huawei",
+    "name": "Huawei P50 Pro",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "huawei-p50-pro"
+  },
+  {
+    "slug": "huawei-p40",
+    "brand": "Huawei",
+    "name": "Huawei P40",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "huawei-p40-8gb-256gb-5g"
+  },
+  {
+    "slug": "huawei-p40-pro",
+    "brand": "Huawei",
+    "name": "Huawei P40 Pro",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "huawei-p40-pro"
+  },
+  {
+    "slug": "huawei-p30",
+    "brand": "Huawei",
+    "name": "Huawei P30",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "huawei-p30-6gb-128gb-4g"
+  },
+  {
+    "slug": "huawei-p30-pro",
+    "brand": "Huawei",
+    "name": "Huawei P30 Pro",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "huawei-p30-pro-8gb-256gb-4g"
+  },
+  {
+    "slug": "huawei-p20",
+    "brand": "Huawei",
+    "name": "Huawei P20",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "huawei-p20-4gb-128gb-4g"
+  },
+  {
+    "slug": "huawei-p20-pro",
+    "brand": "Huawei",
+    "name": "Huawei P20 Pro",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "huawei-p20-pro"
+  },
+  {
+    "slug": "honor-500",
+    "brand": "Honor",
+    "name": "Honor 500",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "honor-500-smart-8gb-256gb-5g"
+  },
+  {
+    "slug": "honor-x6d",
+    "brand": "Honor",
+    "name": "Honor X6d",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "honor-x6d-4gb-256gb-5g"
+  },
+  {
+    "slug": "honor-x9c",
+    "brand": "Honor",
+    "name": "Honor X9c",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "honor-x9c-12gb-256gb-5g"
+  },
+  {
+    "slug": "honor-x9d",
+    "brand": "Honor",
+    "name": "Honor X9d",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "honor-x9d-12gb-256gb-5g"
+  },
+  {
+    "slug": "honor-x7c",
+    "brand": "Honor",
+    "name": "Honor X7c",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "honor-x7c-8gb-256gb-4g"
+  },
+  {
+    "slug": "honor-x9b",
+    "brand": "Honor",
+    "name": "Honor X9b",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "honor-x9b"
+  },
+  {
+    "slug": "honor-x8b",
+    "brand": "Honor",
+    "name": "Honor X8b",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "honor-x8b-8gb-512gb-4g"
+  },
+  {
+    "slug": "honor-x9a",
+    "brand": "Honor",
+    "name": "Honor X9a",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "honor-x9a"
+  },
+  {
+    "slug": "honor-x8",
+    "brand": "Honor",
+    "name": "Honor X8",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "honor-x8"
+  },
+  {
+    "slug": "honor-x9",
+    "brand": "Honor",
+    "name": "Honor X9",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "honor-x9"
+  },
+  {
+    "slug": "honor-x30",
+    "brand": "Honor",
+    "name": "Honor X30",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "honor-x30"
+  },
+  {
+    "slug": "honor-x30i",
+    "brand": "Honor",
+    "name": "Honor X30i",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "honor-x30i"
+  },
+  {
+    "slug": "honor-30",
+    "brand": "Honor",
+    "name": "Honor 30",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "honor-30-8gb-256gb-5g"
+  },
+  {
+    "slug": "honor-x10",
+    "brand": "Honor",
+    "name": "Honor X10",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "honor-x10-5g-6gb-64gb-5g"
+  },
+  {
+    "slug": "honor-20",
+    "brand": "Honor",
+    "name": "Honor 20",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "honor-20-8gb-256gb-4g-lte"
+  },
+  {
+    "slug": "honor-20-pro",
+    "brand": "Honor",
+    "name": "Honor 20 Pro",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "honor-20-pro-8gb-256gb-4g-lte"
+  },
+  {
+    "slug": "honor-10-lite",
+    "brand": "Honor",
+    "name": "Honor 10 Lite",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "honor-10-lite-3gb-32gb-4g"
+  },
+  {
+    "slug": "honor-magic-2",
+    "brand": "Honor",
+    "name": "Honor Magic 2",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "honor-magic-2-6gb-128gb-4g"
+  },
+  {
+    "slug": "pixel-11-pro",
+    "brand": "Google",
+    "name": "Pixel 11 Pro",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-11-pro"
+  },
+  {
+    "slug": "pixel-11-pro-xl",
+    "brand": "Google",
+    "name": "Pixel 11 Pro XL",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-11-pro-xl"
+  },
+  {
+    "slug": "pixel-10",
+    "brand": "Google",
+    "name": "Pixel 10",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-10-5g-12gb-256gb-5g"
+  },
+  {
+    "slug": "pixel-9a",
+    "brand": "Google",
+    "name": "Pixel 9a",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-9a-8gb-128gb-5g"
+  },
+  {
+    "slug": "pixel-8a",
+    "brand": "Google",
+    "name": "Pixel 8a",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-8a-8gb-128gb"
+  },
+  {
+    "slug": "pixel-9",
+    "brand": "Google",
+    "name": "Pixel 9",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-9-8gb-128gb"
+  },
+  {
+    "slug": "pixel-7a",
+    "brand": "Google",
+    "name": "Pixel 7a",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-7a-8gb-128gb"
+  },
+  {
+    "slug": "pixel-8",
+    "brand": "Google",
+    "name": "Pixel 8",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-8-8gb-128gb"
+  },
+  {
+    "slug": "pixel-fold",
+    "brand": "Google",
+    "name": "Pixel Fold",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-fold-12gb-256gb-5g"
+  },
+  {
+    "slug": "pixel-6a",
+    "brand": "Google",
+    "name": "Pixel 6a",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-6a-6gb-128gb"
+  },
+  {
+    "slug": "pixel-7",
+    "brand": "Google",
+    "name": "Pixel 7",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-7-8gb-128gb"
+  },
+  {
+    "slug": "pixel-5a",
+    "brand": "Google",
+    "name": "Pixel 5a",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-5a-6gb-128gb"
+  },
+  {
+    "slug": "pixel-6",
+    "brand": "Google",
+    "name": "Pixel 6",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-6-8gb-128gb"
+  },
+  {
+    "slug": "pixel-5",
+    "brand": "Google",
+    "name": "Pixel 5",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-5"
+  },
+  {
+    "slug": "pixel-4",
+    "brand": "Google",
+    "name": "Pixel 4",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-4-6gb-64gb"
+  },
+  {
+    "slug": "pixel-3",
+    "brand": "Google",
+    "name": "Pixel 3",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "google-pixel-3-4gb-64gb-4g"
+  },
+  {
+    "slug": "oneplus-nord-6",
+    "brand": "OnePlus",
+    "name": "OnePlus Nord 6",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "oneplus-nord-6-5g-12gb-ram-256gb-12gb-256gb-5g"
+  },
+  {
+    "slug": "oneplus-13t",
+    "brand": "OnePlus",
+    "name": "OnePlus 13T",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "oneplus-13t-12gb-256gb-5g"
+  },
+  {
+    "slug": "oneplus-15",
+    "brand": "OnePlus",
+    "name": "OnePlus 15",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "oneplus-15"
+  },
+  {
+    "slug": "oneplus-12",
+    "brand": "OnePlus",
+    "name": "OnePlus 12",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "oneplus-12"
+  },
+  {
+    "slug": "oneplus-12r",
+    "brand": "OnePlus",
+    "name": "OnePlus 12R",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "oneplus-12r"
+  },
+  {
+    "slug": "oneplus-12t",
+    "brand": "OnePlus",
+    "name": "OnePlus 12T",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "oneplus-12t-5g"
+  },
+  {
+    "slug": "oneplus-15r",
+    "brand": "OnePlus",
+    "name": "OnePlus 15R",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "oneplus-15r"
+  },
+  {
+    "slug": "oneplus-10r",
+    "brand": "OnePlus",
+    "name": "OnePlus 10R",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "oneplus-10r"
+  },
+  {
+    "slug": "oneplus-10t",
+    "brand": "OnePlus",
+    "name": "OnePlus 10T",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "oneplus-10t"
+  },
+  {
+    "slug": "oneplus-9r",
+    "brand": "OnePlus",
+    "name": "OnePlus 9R",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "oneplus-9r-8gb-128gb"
+  },
+  {
+    "slug": "oneplus-9t",
+    "brand": "OnePlus",
+    "name": "OnePlus 9T",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "oneplus-9t"
+  },
+  {
+    "slug": "oneplus-8t",
+    "brand": "OnePlus",
+    "name": "OnePlus 8T",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "oneplus-8t"
+  },
+  {
+    "slug": "oneplus-nord",
+    "brand": "OnePlus",
+    "name": "OnePlus Nord",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "oneplus-nord-n100-5g"
+  },
+  {
+    "slug": "oneplus-7",
+    "brand": "OnePlus",
+    "name": "OnePlus 7",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "oneplus-7"
+  },
+  {
+    "slug": "oneplus-7t",
+    "brand": "OnePlus",
+    "name": "OnePlus 7T",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "oneplus-7t-8gb-128gb-4g"
+  },
+  {
+    "slug": "oneplus-6t",
+    "brand": "OnePlus",
+    "name": "OnePlus 6T",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "oneplus-6t"
+  },
+  {
+    "slug": "oppo-find-x9-ultra",
+    "brand": "Oppo",
+    "name": "Oppo Find X9 Ultra",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "oppo-find-x9-ultra"
+  },
+  {
+    "slug": "oppo-find-x9",
+    "brand": "Oppo",
+    "name": "Oppo Find X9",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "oppo-find-x9"
+  },
+  {
+    "slug": "oppo-reno-14",
+    "brand": "Oppo",
+    "name": "Oppo Reno 14",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno-14-5g-8gb-256gb-5g"
+  },
+  {
+    "slug": "oppo-reno-15",
+    "brand": "Oppo",
+    "name": "Oppo Reno 15",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno-15-5g-12gb-ram-256gb-12gb-256gb-5g"
+  },
+  {
+    "slug": "oppo-reno-12",
+    "brand": "Oppo",
+    "name": "Oppo Reno 12",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno-12-12gb-512gb-5g"
+  },
+  {
+    "slug": "oppo-reno-13",
+    "brand": "Oppo",
+    "name": "Oppo Reno 13",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno-13-5g-8gb-128gb-5g"
+  },
+  {
+    "slug": "oppo-find-x6",
+    "brand": "Oppo",
+    "name": "Oppo Find X6",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "oppo-find-x6-12gb-256gb"
+  },
+  {
+    "slug": "oppo-reno-11-pro",
+    "brand": "Oppo",
+    "name": "Oppo Reno 11 Pro",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno-11-pro"
+  },
+  {
+    "slug": "oppo-reno-8",
+    "brand": "Oppo",
+    "name": "Oppo Reno 8",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno8-8gb-128gb"
+  },
+  {
+    "slug": "oppo-reno-9",
+    "brand": "Oppo",
+    "name": "Oppo Reno 9",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno9-8gb-128gb"
+  },
+  {
+    "slug": "oppo-find-x3",
+    "brand": "Oppo",
+    "name": "Oppo Find X3",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "oppo-find-x3-8gb-128gb-5g"
+  },
+  {
+    "slug": "oppo-reno-6",
+    "brand": "Oppo",
+    "name": "Oppo Reno 6",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno6-8gb-128gb"
+  },
+  {
+    "slug": "oppo-reno-4",
+    "brand": "Oppo",
+    "name": "Oppo Reno 4",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno4-8gb-128gb"
+  },
+  {
+    "slug": "oppo-reno-5",
+    "brand": "Oppo",
+    "name": "Oppo Reno 5",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno5-8gb-128gb"
+  },
+  {
+    "slug": "oppo-reno-2",
+    "brand": "Oppo",
+    "name": "Oppo Reno 2",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno-2-8gb-128gb-4g"
+  },
+  {
+    "slug": "oppo-reno-3",
+    "brand": "Oppo",
+    "name": "Oppo Reno 3",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "oppo-reno3-8gb-128gb"
+  },
+  {
+    "slug": "oppo-a72",
+    "brand": "Oppo",
+    "name": "Oppo A72",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "oppo-a72-3gb-16gb-4g"
+  },
+  {
+    "slug": "oppo-a83",
+    "brand": "Oppo",
+    "name": "Oppo A83",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "oppo-a83-2gb-16gb-4g"
+  },
+  {
+    "slug": "realme-c83",
+    "brand": "Realme",
+    "name": "Realme C83",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "realme-c83-5g-4gb-ram-128gb-4gb-128gb-5g"
+  },
+  {
+    "slug": "realme-c71",
+    "brand": "Realme",
+    "name": "Realme C71",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "realme-c71-4gb-128gb-4g"
+  },
+  {
+    "slug": "realme-c73",
+    "brand": "Realme",
+    "name": "Realme C73",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "realme-c73-4gb-64gb-5g"
+  },
+  {
+    "slug": "realme-c85",
+    "brand": "Realme",
+    "name": "Realme C85",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "realme-c85-5g-6gb-ram-128gb-6gb-128gb-5g"
+  },
+  {
+    "slug": "realme-c67",
+    "brand": "Realme",
+    "name": "Realme C67",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "realme-c67-6gb-128gb"
+  },
+  {
+    "slug": "realme-c75",
+    "brand": "Realme",
+    "name": "Realme C75",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "realme-c75-6gb-128gb"
+  },
+  {
+    "slug": "realme-c53",
+    "brand": "Realme",
+    "name": "Realme C53",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "realme-c53-6gb-64gb-4g"
+  },
+  {
+    "slug": "realme-c55",
+    "brand": "Realme",
+    "name": "Realme C55",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "realme-c55"
+  },
+  {
+    "slug": "realme-c33",
+    "brand": "Realme",
+    "name": "Realme C33",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "realme-c33-3gb-32gb-4g"
+  },
+  {
+    "slug": "realme-c35",
+    "brand": "Realme",
+    "name": "Realme C35",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "realme-c35-4gb-128gb-4g"
+  },
+  {
+    "slug": "realme-c25",
+    "brand": "Realme",
+    "name": "Realme C25",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "realme-c25"
+  },
+  {
+    "slug": "realme-gt",
+    "brand": "Realme",
+    "name": "Realme GT",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "realme-gt"
+  },
+  {
+    "slug": "realme-c15",
+    "brand": "Realme",
+    "name": "Realme C15",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "realme-c15-4gb-64gb-4g"
+  },
+  {
+    "slug": "realme-c17",
+    "brand": "Realme",
+    "name": "Realme C17",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "realme-c17-6gb-128gb-4g"
+  },
+  {
+    "slug": "realme-3",
+    "brand": "Realme",
+    "name": "Realme 3",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "realme-3"
+  },
+  {
+    "slug": "realme-5",
+    "brand": "Realme",
+    "name": "Realme 5",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "realme-5-3gb-32gb-4g"
+  },
+  {
+    "slug": "realme-1",
+    "brand": "Realme",
+    "name": "Realme 1",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "realme-1"
+  },
+  {
+    "slug": "realme-2",
+    "brand": "Realme",
+    "name": "Realme 2",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "realme-2-4gb-64gb-4g"
+  },
+  {
+    "slug": "motorola-moto-g67",
+    "brand": "Motorola",
+    "name": "Motorola Moto G67",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "motorola-moto-g67-4gb-128gb-5g"
+  },
+  {
+    "slug": "motorola-razr-ultra",
+    "brand": "Motorola",
+    "name": "Motorola Razr Ultra",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "motorola-razr-ultra-2026-16gb-512gb-5g"
+  },
+  {
+    "slug": "motorola-edge",
+    "brand": "Motorola",
+    "name": "Motorola Edge",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-2025"
+  },
+  {
+    "slug": "motorola-edge-60",
+    "brand": "Motorola",
+    "name": "Motorola Edge 60",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-60-12gb-256gb-5g"
+  },
+  {
+    "slug": "motorola-razr-60",
+    "brand": "Motorola",
+    "name": "Motorola Razr 60",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "motorola-razr-60-8gb-8gb-5g"
+  },
+  {
+    "slug": "motorola-edge-50",
+    "brand": "Motorola",
+    "name": "Motorola Edge 50",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-50-8gb-256gb"
+  },
+  {
+    "slug": "motorola-razr-50",
+    "brand": "Motorola",
+    "name": "Motorola Razr 50",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "motorola-razr-50-8gb-256gb"
+  },
+  {
+    "slug": "motorola-razr-50-ultra",
+    "brand": "Motorola",
+    "name": "Motorola Razr 50 Ultra",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "motorola-razr-50-ultra"
+  },
+  {
+    "slug": "motorola-edge-40",
+    "brand": "Motorola",
+    "name": "Motorola Edge 40",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-40-8gb-256gb-5g"
+  },
+  {
+    "slug": "motorola-razr-40",
+    "brand": "Motorola",
+    "name": "Motorola Razr 40",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "motorola-razr-40-8gb-256gb-5g"
+  },
+  {
+    "slug": "motorola-razr-40-ultra",
+    "brand": "Motorola",
+    "name": "Motorola Razr 40 Ultra",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "motorola-razr-40-ultra"
+  },
+  {
+    "slug": "motorola-edge-30",
+    "brand": "Motorola",
+    "name": "Motorola Edge 30",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-30-6gb-128gb-5g"
+  },
+  {
+    "slug": "motorola-edge-30-pro",
+    "brand": "Motorola",
+    "name": "Motorola Edge 30 Pro",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-30-pro-8gb-128gb-5g"
+  },
+  {
+    "slug": "motorola-edge-30-ultra",
+    "brand": "Motorola",
+    "name": "Motorola Edge 30 Ultra",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-30-ultra"
+  },
+  {
+    "slug": "motorola-edge-20",
+    "brand": "Motorola",
+    "name": "Motorola Edge 20",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-20-8gb-6gb-5g"
+  },
+  {
+    "slug": "motorola-edge-20-pro",
+    "brand": "Motorola",
+    "name": "Motorola Edge 20 Pro",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-20-pro-8gb-128gb-5g"
+  },
+  {
+    "slug": "motorola-edge-plus",
+    "brand": "Motorola",
+    "name": "Motorola Edge Plus",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "motorola-edge-plus-12gb-256gb-5g"
+  },
+  {
+    "slug": "motorola-razr",
+    "brand": "Motorola",
+    "name": "Motorola Razr",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "motorola-razr"
+  },
+  {
+    "slug": "nokia-g22",
+    "brand": "Nokia",
+    "name": "Nokia G22",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "nokia-g22-4gb-64gb-4g-lte"
+  },
+  {
+    "slug": "nokia-g42",
+    "brand": "Nokia",
+    "name": "Nokia G42",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "nokia-g42-4gb-128gb"
+  },
+  {
+    "slug": "nokia-g60",
+    "brand": "Nokia",
+    "name": "Nokia G60",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "nokia-g60-6gb-4gb-5g"
+  },
+  {
+    "slug": "nokia-x30",
+    "brand": "Nokia",
+    "name": "Nokia X30",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "nokia-x30-8gb-6gb-5g"
+  },
+  {
+    "slug": "nokia-g20",
+    "brand": "Nokia",
+    "name": "Nokia G20",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "nokia-g20-4gb-64gb"
+  },
+  {
+    "slug": "nokia-g50",
+    "brand": "Nokia",
+    "name": "Nokia G50",
+    "year": 2021,
+    "tier": "generic",
+    "techApiSlug": "nokia-g50-6gb-4gb-5g"
+  },
+  {
+    "slug": "nokia-5-3",
+    "brand": "Nokia",
+    "name": "Nokia 5.3",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "nokia-5-3-3gb-64gb-4g"
+  },
+  {
+    "slug": "nokia-8-3",
+    "brand": "Nokia",
+    "name": "Nokia 8.3",
+    "year": 2020,
+    "tier": "generic",
+    "techApiSlug": "nokia-8-3-5g-6gb-64gb-5g"
+  },
+  {
+    "slug": "nokia-7-2",
+    "brand": "Nokia",
+    "name": "Nokia 7.2",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "nokia-7-2-4gb"
+  },
+  {
+    "slug": "nokia-x71",
+    "brand": "Nokia",
+    "name": "Nokia X71",
+    "year": 2019,
+    "tier": "generic",
+    "techApiSlug": "nokia-x71-6gb-128gb-4g"
+  },
+  {
+    "slug": "nokia-7-1",
+    "brand": "Nokia",
+    "name": "Nokia 7.1",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "nokia-7-1-4gb-64gb-4g"
+  },
+  {
+    "slug": "nokia-8-1",
+    "brand": "Nokia",
+    "name": "Nokia 8.1",
+    "year": 2018,
+    "tier": "generic",
+    "techApiSlug": "nokia-8-1-4gb-64gb-4g"
+  },
+  {
+    "slug": "nothing-phone-4a-pro",
+    "brand": "Nothing",
+    "name": "Nothing Phone (4a) Pro",
+    "year": 2026,
+    "tier": "generic",
+    "techApiSlug": "nothing-phone-4a-pro-8gb-ram-256gb-8gb-256gb-5g"
+  },
+  {
+    "slug": "nothing-cmf-phone-2-pro",
+    "brand": "Nothing",
+    "name": "Nothing CMF Phone 2 Pro",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "nothing-cmf-phone-2-pro"
+  },
+  {
+    "slug": "nothing-phone-3",
+    "brand": "Nothing",
+    "name": "Nothing Phone (3)",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "nothing-phone-3"
+  },
+  {
+    "slug": "nothing-phone-3a",
+    "brand": "Nothing",
+    "name": "Nothing Phone (3a)",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "nothing-phone-3a"
+  },
+  {
+    "slug": "nothing-phone-3a-pro",
+    "brand": "Nothing",
+    "name": "Nothing Phone (3a) Pro",
+    "year": 2025,
+    "tier": "generic",
+    "techApiSlug": "nothing-phone-3a-pro-5g-premium-edition-dual-sim-td-lte-in-256gb-a059p-nothing-asteroids-plus"
+  },
+  {
+    "slug": "nothing-cmf-phone-1",
+    "brand": "Nothing",
+    "name": "Nothing CMF Phone 1",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "nothing-cmf-phone-1-6gb-128gb-5g"
+  },
+  {
+    "slug": "nothing-phone-2a",
+    "brand": "Nothing",
+    "name": "Nothing Phone (2a)",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "nothing-phone-2a"
+  },
+  {
+    "slug": "nothing-phone-2a-plus",
+    "brand": "Nothing",
+    "name": "Nothing Phone (2a) Plus",
+    "year": 2024,
+    "tier": "generic",
+    "techApiSlug": "nothing-phone-plus-12gb-8gb-5g"
+  },
+  {
+    "slug": "nothing-phone-2",
+    "brand": "Nothing",
+    "name": "Nothing Phone (2)",
+    "year": 2023,
+    "tier": "generic",
+    "techApiSlug": "nothing-phone-2"
+  },
+  {
+    "slug": "nothing-phone-1",
+    "brand": "Nothing",
+    "name": "Nothing Phone (1)",
+    "year": 2022,
+    "tier": "generic",
+    "techApiSlug": "nothing-phone-1"
+  }
+]
